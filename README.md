@@ -1,27 +1,20 @@
-# rawdrawandroidexample
+# Sonora
 
-Example app using rawdrawandroid as a submodule.  Check out rawdrawandroid here:
+Sonora is a native Android music player built with rawdrawandroid and CNFA.
+It includes three synthesized tracks, animated artwork, playback controls,
+track navigation, and touch seeking.
 
-https://github.com/cnlohr/rawdrawandroid
+Initialize the declared submodules and create a signing key:
 
-Starting from no folder at all:
+```sh
+git submodule update --init --recursive
+make keystore
 ```
-	# git submodule add https://github.com/cnlohr/rawdrawandroid
-	# git submodule update --init --recursive
-	# make my-release-key.keystore
-	# cp rawdrawandroid/AndroidManifest.xml .
-```
 
-Now, edit the `Makefile`, to mimic this and edit `AndroidManifest.xml` with your new project name.
+Build and install:
 
-Be sure to make anywhere that says `cnfgtest` or in the case of this project `rawdrawandroid` now read your new project name, potentially also updating anywhere it says `yourorg`.
-
-Failure to edit both the Makefile and AndroidManifest.xml will cause your project to fail.
-
-Now, you can build your application.
-
-```
-	# make clean all push run
+```sh
+make clean all push run
 ```
 
 
