@@ -14,5 +14,8 @@ jobs:
     steps:
     - uses: actions/checkout@v4
 
-    - name: Install dependencies
-      run: make
+    - name: Keystore
+      run: make keystore
+
+    - name: Compile
+      run: make push run
